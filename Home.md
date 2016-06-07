@@ -30,9 +30,7 @@ Regardless, updating the wildlife globally will be a massive effort in the art d
 
 It appears the trees come from this pack -> http://www.planetminecraft.com/project/native-trees-of-europe-template-repository-1779952/ , although I'm not sure why the schematic extensions are given the filetype ".myschematic". Maybe this is a naming convention? 
 
-I would like to test renaming the format to ".schematic" to see if the files still load properly, and if importing McEdit schematics will still work.
-
-Need to ask author how he created schematics, as loading the generated ones into mcedit doesn't seem to work.
+I need to ask the author how he created schematics, as loading the generated ones into mcedit doesn't seem to work.
 
 
 ## Geology:
