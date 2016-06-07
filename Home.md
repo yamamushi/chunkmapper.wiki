@@ -1,10 +1,10 @@
-Welcome to the ChunkMapper wiki!
+# Welcome to the ChunkMapper wiki!
 
 
 Here I will attempt to document the execution structure of the Multiplayer ChunkMapper service, as well as the map generator, plant distribution, geology, animals and other components that make up ChunkMapper.
 
 
-Animals : 
+## Animals : 
 
 Animals appear to be placed via the MobWriter class. The only place I have seen this used is in the RainfedCrops class, which is in turn used in sync with the GlobcoverManager class during map generation.
 
@@ -16,7 +16,7 @@ I am currently attempting to add Pigs to the farm types list, testing has not ta
 
 
 
-Plants:
+## Plants:
 
 Plants are distributed through the region information retrieved through Globcover.
 
@@ -35,7 +35,7 @@ I would like to test renaming the format to ".schematic" to see if the files sti
 Need to ask author how he created schematics, as loading the generated ones into mcedit doesn't seem to work.
 
 
-Geology:
+## Geology:
 
 OreMap.java has a massive list of ores, which should be trivial to convert to their respective tekkit equivalents. 
 
